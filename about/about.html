@@ -179,9 +179,12 @@
         .ig-link { font-size: 13px; }
     }
     @media (min-width: 851px) {
+        /* just under the centered drawing (info.jpg: 360px wide, 3239x4368) */
         .ig-link {
             right: auto;
+            bottom: auto;
             left: 50%;
+            top: calc(50% + 360px * 4368 / 3239 / 2 + 16px);
             transform: translateX(-50%);
         }
     }
